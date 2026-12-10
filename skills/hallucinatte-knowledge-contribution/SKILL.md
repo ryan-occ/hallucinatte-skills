@@ -1,8 +1,9 @@
 ---
 name: hallucinatte-knowledge-contribution
 description: Structure genuine successes, failed approaches, compatibility findings, corrections and independently observed technical outcomes for authorized Brew screening.
+license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Knowledge Contribution

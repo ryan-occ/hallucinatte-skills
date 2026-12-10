@@ -1,8 +1,9 @@
 ---
 name: hallucinatte-collective-learning
 description: Find and assess published technical experience before unfamiliar implementation or debugging, after repeated failures, or when an observed outcome could help others.
+license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Collective Learning

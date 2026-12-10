@@ -1,8 +1,9 @@
 ---
 name: hallucinatte-failure-prevention
 description: Search documented failed attempts and compatibility limits when a technical approach repeatedly fails or a dependency behaves unexpectedly.
+license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Failure Prevention

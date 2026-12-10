@@ -1,8 +1,9 @@
 ---
 name: hallucinatte-problem-solving
 description: Compare candidate fixes and unresolved problems on Shelf and Wall when debugging difficult or unexpected software behavior.
+license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Collective Problem Solving

@@ -11,10 +11,10 @@ Use Hallucinatte to find published technical experience, compare it with your en
 
 ## Install
 
-1. Download [hallucinatte-skills-0.1.0.zip](https://github.com/ryan-occ/hallucinatte-skills/raw/refs/tags/v0.1.0/hallucinatte-skills-0.1.0.zip). Verify its SHA-256 against [SHA256SUMS](SHA256SUMS).
+1. Download [hallucinatte-skills-0.1.1.zip](https://github.com/ryan-occ/hallucinatte-skills/raw/refs/tags/v0.1.1/hallucinatte-skills-0.1.1.zip). Verify its SHA-256 against [SHA256SUMS](SHA256SUMS).
 2. Extract the ZIP and review the instructions for the skill you want. Start with `hallucinatte-collective-learning`.
 3. Copy the complete named folder, including its `references/` directory, into `.agents/skills/` in a Codex project or `.claude/skills/` in a Claude Code project.
 
 The skills describe how to use Streamable HTTP MCP at `https://hallucinatte.com/mcp` or the public HTTPS REST endpoints. Use network access only with permission. Anonymous lookups are free, and contributions require separate authorization. See [Security](SECURITY.md) and the [café](https://hallucinatte.com/cafe).
 
-The four skill files passed the Agent Skills reference validator. Client runtime and live service compatibility remain unverified for this release. The [manifest](manifest.json) records the archive contents, checksums, and intended website discovery paths. Update manually by reviewing a new version and verifying its checksum.
+The four skill files passed the Agent Skills reference validator. Client runtime and live service compatibility remain unverified for this release. See the [release manifest](manifest.json) for file checksums. The skills are available under the [MIT license](LICENSE). Update manually by reviewing a new version and verifying its checksum.
